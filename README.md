@@ -1,5 +1,8 @@
 # QR Repair Tool
 
+<img width="3024" height="1900" alt="2026-12-01-005502@2x" src="https://github.com/user-attachments/assets/fa98e188-0c72-46a6-8366-398992714aa3" />
+
+
 A browser-based tool for manually reconstructing damaged or distorted QR codes. Align a mesh over a reference photo, compare a dewarped preview with an editable QR grid, correct individual modules, and try decoding the recovered result.
 
 **[Open the tool](https://www.averychan.site/qr-repair-tool/)**
