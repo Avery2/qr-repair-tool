@@ -26,7 +26,9 @@ The included photo and repair state are a worked example—not the tool's purpos
 4. In the editable grid, left-click/drag to paint and right-click to confirm cells. Turn anchor mode off when working with pixels if a pin-selection mode is active.
 5. Try **Decode** or **Decode suggestion**. Export a PNG or backup to preserve the result.
 
-Use **Import PNG / backup** to restore `example-backup.json` explicitly, including its mesh settings. **Reset** restores the example's pixel grid and confirmations while leaving current mesh pins unchanged.
+Use the prominent **Choose file** button or drag a file onto the upload area to import a compatible clean QR PNG or JSON backup. Import status and errors appear directly in the upload area; drop one file at a time. Reference photos and screenshots are not supported by this importer.
+
+Use **Choose file** (or **Import PNG / backup**) to restore `example-backup.json` explicitly, including its mesh settings. **Reset** restores the example's pixel grid and confirmations while leaving current mesh pins unchanged.
 
 ## Current limitations
 
