@@ -2,14 +2,14 @@
 
 A browser-based tool for manually reconstructing damaged or distorted QR codes. Align a mesh over a reference photo, compare a dewarped preview with an editable QR grid, correct individual modules, and try decoding the recovered result.
 
-**[Open the tool](https://avery2.github.io/qr-repair-tool/)**
+**[Open the tool](https://www.averychan.site/qr-repair-tool/)**
 
 The included photo and repair state are a worked example—not the tool's purpose or a claim that it can only repair that particular code. `example-backup.json` is loaded by default on first use, including edited pixels, confirmed cells, mesh anchors, local reach, and edge-fitting settings. Later visits resume progress saved in that browser.
 
 ## Features
 
 - Editable black/white modules with confirmation markers and uncertainty hints.
-- 1,764 draggable grid intersections with locally adjustable deformation.
+- 1,764 draggable grid intersections with locally adjustable deformation; local reach defaults to 24 and supports values from 3 to 48.
 - Side-by-side edited grid, reference photo, and live dewarped preview.
 - Optional edge fitting, thresholding, overlays, and difference highlighting.
 - Apply photo-derived suggestions without overwriting confirmed cells.
